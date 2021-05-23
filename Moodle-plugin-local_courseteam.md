@@ -18,7 +18,7 @@ This plugin depends on: https://moodle.org/plugins/local_o365
 
 ### Versions
 1.0 (2021051200)  
-Moodle 3.11
+Moodle 3.10, 3.11
 
 ### Useful links
 * [Source control URL](https://github.com/eveonmission/moodle-local_courseteam)  
