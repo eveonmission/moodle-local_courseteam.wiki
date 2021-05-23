@@ -2,12 +2,11 @@
 
 **This plugin enables the teacher to generate an MS Teams group from the Moodle course configuration page.**
 
-The plugin local_courseteam is visible for the editing teacher of the current course enabling the teacher to generate/remove the  
-course MS Teams group for their own courses through the course configuration page.
+The plugin local_courseteam is visible for the editing teacher of the current course enabling the teacher to generate/remove the course MS Teams group for their own courses through the course configuration page.
 
-After enabling the plugin will appear at the bottom of the side menu and will be visible to the editing teacher and administrator.  
-The MS Teams group will be generated with the full name of the course with the teacher as the group owner.  
-The participants of the course will be synchronized to the generated Teams group.  
+* The plugin will appear at the bottom of the side menu and will be visible to the editing teacher and administrator.  
+* The MS Teams group will be generated with the full name of the course with the teacher as the group owner.  
+* The participants of the course will be synchronized to the generated Teams group.  
 
 The plugin uses the capabilities of local_o365 to generate and synchronize the Moodle course participant to the MS Teams group.   
 While local_o365 is only accessible to the administrator, local_courseteam is visible to the editing teacher enabling the teacher to   
@@ -24,9 +23,9 @@ This plugin depends on: https://moodle.org/plugins/local_o365
 Moodle 3.11
 
 ### Useful links
-[Source control URL](https://github.com/eveonmission/moodle-local_courseteam)  
-[Bug tracker](https://github.com/eveonmission/moodle-local_courseteam/issues)  
-Discussion - will be added soon!  
+* [Source control URL](https://github.com/eveonmission/moodle-local_courseteam)  
+* [Bug tracker](https://github.com/eveonmission/moodle-local_courseteam/issues)  
+* Discussion - will be added soon!  
 
 ### Screenshots
 
