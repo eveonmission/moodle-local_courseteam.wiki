@@ -26,6 +26,7 @@ Moodle 3.11
 * [Source control URL](https://github.com/eveonmission/moodle-local_courseteam)  
 * [Bug tracker](https://github.com/eveonmission/moodle-local_courseteam/issues)  
 * Discussion - will be added soon!  
+* Moodle documentation - will be added soon! 
 
 ### Screenshots
 
