@@ -24,7 +24,7 @@ Moodle 3.10, 3.11
 * [Source control URL](https://github.com/eveonmission/moodle-local_courseteam)  
 * [Bug tracker](https://github.com/eveonmission/moodle-local_courseteam/issues)  
 * [Discussion](https://moodle.org/mod/forum/discuss.php?d=422577)
-* Moodle documentation - will be added soon! 
+* [Moodle docs](https://docs.moodle.org/en/local_courseteam)
 
 ### Screenshots
 ![Enabling the plugin](https://user-images.githubusercontent.com/22053469/119257224-fac6ff00-bbcc-11eb-817a-fcef9997f9c9.png)
