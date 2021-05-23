@@ -11,7 +11,7 @@ While local_o365 is only accessible to the administrator, local_courseteam is vi
 generate/remove the course MS Teams group for their own courses without contacting the administrator.  
 
 The Moodle administrator can see the plugin but cannot create Teams groups through the course view because the   
-the plugin will use the logged-in user as the owner of the Teams group while attempting to create the group.  
+plugin will use the logged-in user as the owner of the Teams group while attempting to create the group.  
 
 ### Dependencies
 This plugin depends on: https://moodle.org/plugins/local_o365
