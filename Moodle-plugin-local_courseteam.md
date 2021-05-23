@@ -1,5 +1,3 @@
-# Moodle plugin local_courseteam
-
 **This plugin enables the teacher to generate an MS Teams group from the Moodle course configuration page.**
 
 The plugin local_courseteam is visible for the editing teacher of the current course enabling the teacher to generate/remove the course MS Teams group for their own courses through the course configuration page.
