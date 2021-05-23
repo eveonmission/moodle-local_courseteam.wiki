@@ -29,7 +29,19 @@ Moodle 3.11
 * Moodle documentation - will be added soon! 
 
 ### Screenshots
+![Enabling the plugin](https://user-images.githubusercontent.com/22053469/119257224-fac6ff00-bbcc-11eb-817a-fcef9997f9c9.png)
 
+***
+
+![side menu](https://user-images.githubusercontent.com/22053469/119257262-234ef900-bbcd-11eb-8430-984e99f8e9d5.png)
+
+***
+
+![plugin page](https://user-images.githubusercontent.com/22053469/119257296-4bd6f300-bbcd-11eb-8299-10abd683d99e.png)
+
+***
+
+![success message](https://user-images.githubusercontent.com/22053469/119257317-5f825980-bbcd-11eb-902e-5f285835eb64.png)
 
 ### Contributors
 Eve Ormisson  
