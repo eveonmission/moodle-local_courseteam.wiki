@@ -23,7 +23,7 @@ Moodle 3.11
 ### Useful links
 * [Source control URL](https://github.com/eveonmission/moodle-local_courseteam)  
 * [Bug tracker](https://github.com/eveonmission/moodle-local_courseteam/issues)  
-* Discussion - will be added soon!  
+* [Discussion](https://moodle.org/mod/forum/discuss.php?d=422577)
 * Moodle documentation - will be added soon! 
 
 ### Screenshots
